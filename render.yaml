@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: alfred-server
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: ALFRED_SECRET
+        value: batman-alfred-2026
+      - key: PORT
+        value: 8080

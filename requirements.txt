@@ -1,0 +1,3 @@
+# Alfred Server - No external dependencies needed
+# Uses Python standard library only
+# Python 3.8+ required
